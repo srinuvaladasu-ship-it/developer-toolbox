@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Six fast, offline tools for developers. Create QR codes, format JSON, encode text, generate UUIDs and count words locally.">
+<title>Devkit · Developer Toolbox</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="qrcode.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#qr"><img width="35" height="35" src="logo.svg" alt="">Devkit</a>
+  <div class="actions">
+    <button id="find" aria-label="Search tools"><span data-icon="search"></span><span>Search tools</span><kbd>Ctrl K</kbd></button>
+    <button id="theme" aria-label="Toggle dark mode"></button>
+  </div>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div><h1>Developer toolbox<span>.</span></h1>
+    <p>Everyday utilities that run right in your browser.</p></div>
+    <img src="stack.svg" alt="" width="250" height="130">
+  </section>
+  <nav aria-label="Tools" id="tools"></nav>
+  <section class="panel">
+    <div class="heading"><h2 id="title"></h2><button id="reset"><span data-icon="reset"></span>Reset</button></div>
+    <div id="workspace"></div>
+  </section>
+  <footer><span data-icon="shield"></span> Your data stays on this device.</footer>
+</main>
+<dialog aria-label="Search tools">
+  <div class="searchbar"><span data-icon="search"></span><input id="query" placeholder="Search tools…" aria-label="Search" autocomplete="off"><button id="close" aria-label="Close search">Esc</button></div>
+  <div id="results"></div>
+</dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
